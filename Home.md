@@ -2,51 +2,6 @@
 
 ## heroku deployment
 
-I was able to deploy the client and server side code together to a Heroku application. Here are the steps I took:
-
-NOTE: I am  deploying with GitLab continuous integration but these are the basics that should be able to send you in the right direction.
-
-In the root of the project in the package.json I have this:
- "scripts": {
-    "start": "node ./server/dist/index.js",
-    "postinstall": "cd server && npm install && cd ../client && npm install"
-  },
-  "engines": {
-    "node": "9.2.0",
-    "npm": "6.0.0"
-  }
-
-Of course you will need to find your own versions of node and npm. The post install here will install all the necessary packages in your server package.json and then switch to the client folder and install the client side packages.
-
-Server Side Package.json
-
- "scripts": {
-    "build": "gulp",
-    "start": "node dist/index.js",
-    "postinstall": "gulp build"
-  },
-Post install will create the gulp build here and the entry point is in the dist/index.js file.
-
-Client Side package.json
-
-"scripts": {
-    "ng": "ng",
-    "start": "node server.js",
-    "build": "ng build",
-    "test": "ng test",
-    "lint": "ng lint",
-    "e2e": "ng e2e",
-    "postinstall": "ng build --prod --aot=true --build-optimizer=true"
-  },
-Post install here will make the production build of the application. For "start" I dont believe I need that entry, but I am not sure and have not tested it without.
-
-Also, in the root of the project add a file called Procfile (no extension) and add this one line: 
-web node server/dist/index.js
-
-This tells Heroku wich Dyno you are using.
-
-There are other particular specific to the GitLab integration but this is the basic setup with the package.json files to make sure they are performing their specific functions.
-
 ## zeit.co deployment
 
 I've successfully deploy to zeit separating the client and the server. Here are my steps:
