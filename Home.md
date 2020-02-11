@@ -1,1 +1,1 @@
-Welcome to the socket-io-typescript-chat wiki!
+[Server Deployment](https://github.com/luixaviles/socket-io-typescript-chat/wiki/Server-Deployment)
