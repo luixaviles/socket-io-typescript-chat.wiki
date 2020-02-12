@@ -60,7 +60,7 @@ There are other particular specific to the GitLab integration but this is the ba
 
 #### Now version 2 (Serverless)
 
-As of writing this, Zeit does not support socket.io as a serverless option. It [recommends using Pusher](https://zeit.co/guides/deploying-pusher-channels-with-zeit-now) instead. You can follow this discussion in this spectrum forum: [can i use socket.io on now serverles Zeit?] (https://spectrum.chat/zeit/now/can-i-use-socket-io-on-now-serverless~759ec87b-a55e-429c-976d-8208976127b9).  
+As of writing this, Zeit does not support socket.io as a serverless option. It [recommends using Pusher](https://zeit.co/guides/deploying-pusher-channels-with-zeit-now) instead. You can follow this discussion in this spectrum forum: [can i use socket.io on now serverles Zeit?](https://spectrum.chat/zeit/now/can-i-use-socket-io-on-now-serverless~759ec87b-a55e-429c-976d-8208976127b9).  
 
 #### Now version 1 (Docker Container)
 
